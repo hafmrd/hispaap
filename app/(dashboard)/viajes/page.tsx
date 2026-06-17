@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { notFound } from "next/navigation";
 import { getViajes, deleteViaje } from "@/app/actions/viajes";
 import { getCurrentUserRole } from "@/lib/auth";
 import { Button } from "@/components/ui/button";

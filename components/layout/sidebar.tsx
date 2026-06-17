@@ -17,8 +17,6 @@ interface SidebarProps {
   role: UserRole;
 }
 
-const adminOnly = ["suplidores", "clientes", "camiones", "choferes", "rutas"];
-
 const links = [
   { href: "/", label: "Dashboard", icon: LayoutDashboard },
   { href: "/viajes", label: "Control de Viajes", icon: Truck },
